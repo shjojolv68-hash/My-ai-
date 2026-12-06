@@ -1,0 +1,6 @@
+{
+  "name": "MJ",
+  "description": "A minimal, voice-only AI companion for Sojol.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
